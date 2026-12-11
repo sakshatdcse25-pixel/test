@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Vercel Prototype</title>
+    <style>
+        *, *::before, *::after {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+            line-height: 1.5;
+            color: #000;
+            background-color: #fff;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        .container {
+            width: 100%;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 2rem 1.5rem;
+        }
+
+        header {
+            border-bottom: 1px solid #eaeaea;
+            padding-bottom: 2rem;
+            margin-bottom: 3rem;
+        }
+
+        h1 {
+            font-size: clamp(2rem, 8vw, 3rem);
+            font-weight: 800;
+            letter-spacing: -0.05rem;
+            margin: 0 0 1rem 0;
+        }
+
+        .lead {
+            font-size: 1.25rem;
+            color: #666;
+            margin: 0;
+        }
+
+        .grid {
+            display: grid;
+            gap: 1.5rem;
+            grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+        }
+
+        .card {
+            padding: 1.5rem;
+            border: 1px solid #eaeaea;
+            border-radius: 8px;
+            transition: border-color 0.2s ease;
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .card:hover {
+            border-color: #0070f3;
+        }
+
+        .card h2 {
+            margin: 0 0 0.5rem 0;
+            font-size: 1.25rem;
+        }
+
+        .card p {
+            margin: 0;
+            color: #666;
+            font-size: 0.95rem;
+        }
+
+        .cta-section {
+            margin-top: 4rem;
+            padding: 3rem 1.5rem;
+            background: #fafafa;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .button {
+            display: inline-block;
+            background: #000;
+            color: #fff;
+            padding: 0.75rem 2rem;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 500;
+            min-width: 44px;
+            min-height: 44px;
+            transition: background 0.2s ease;
+        }
+
+        .button:hover {
+            background: #333;
+        }
+
+        footer {
+            margin-top: 5rem;
+            padding-top: 2rem;
+            border-top: 1px solid #eaeaea;
+            text-align: center;
+            color: #888;
+            font-size: 0.875rem;
+        }
+
+        @media (min-width: 768px) {
+            .container {
+                padding: 4rem 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <header>
+        <h1>Vercel Prototype</h1>
+        <p class="lead">A simple HTML and CSS template to test your deployment workflow.</p>
+    </header>
+
+    <main>
+        <div class="grid">
+            <div class="card">
+                <h2>Fast Deployment</h2>
+                <p>Push to git and watch your site go live in seconds with global edge delivery.</p>
+            </div>
+            <div class="card">
+                <h2>Instant Previews</h2>
+                <p>Every pull request gets its own unique URL to share with your team.</p>
+            </div>
+        </div>
+
+        <section class="cta-section">
+            <h2>Ready to go live?</h2>
+            <p style="margin-bottom: 1.5rem;">This prototype is mobile-responsive and follows modern web standards.</p>
+            <a href="#" class="button">Get Started</a>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Vercel Prototype Site</p>
+    </footer>
+</div>
+
+</body>
+</html>
